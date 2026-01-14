@@ -1,0 +1,21 @@
+{
+    "CacheSize": 200,
+    "PreloadBuffer": true,
+    "ReaderReadAHead": 95,
+    "UseDisk": false,
+    "TorsrentsPath": "",
+    "RemoveCacheOnDrop": true,
+    "EnableIPv6": false,
+    "ForceEncrypt": false,
+    "DisableTCP": false,
+    "DisableUTP": false,
+    "DisableUPNP": false,
+    "DisableDHT": false,
+    "DisablePEX": false,
+    "DisableUpload": false,
+    "DownloadRateLimit": 0,
+    "UploadRateLimit": 0,
+    "ConnectionsLimit": 50,
+    "PeersListenPort": 0,
+    "Strategy": 2
+}
